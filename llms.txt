@@ -15,6 +15,7 @@
 - [AEO & AI SEO: local search + AI discovery](https://www.streamlinedcontent.com/solutions/local-search/index.html)
 - [AI consulting & content](https://www.streamlinedcontent.com/solutions/content-systems/index.html)
 - [Marketing automation](https://www.streamlinedcontent.com/solutions/lead-automation/index.html)
+- [System design & architecture: private, local AI systems, blueprints from $499](https://www.streamlinedcontent.com/solutions/system-design/index.html)
 - [Streamlined+ (pay-what-you-can AI-built report, $25-$99, human-checked)](https://www.streamlinedcontent.com/streamlined-plus/index.html)
 
 ## Start here
