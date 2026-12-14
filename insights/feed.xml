@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Streamlined Content: Insights</title>
+    <link>https://www.streamlinedcontent.com/insights/index.html</link>
+    <atom:link href="https://www.streamlinedcontent.com/insights/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Long reads on search, AI answers, and the quiet mechanics of being chosen.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The Chain: Why AI, Not Just SEO, Decides Who Gets Named</title>
+      <link>https://www.streamlinedcontent.com/insights/why-ai-not-seo/index.html</link>
+      <guid isPermaLink="true">https://www.streamlinedcontent.com/insights/why-ai-not-seo/index.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A local &quot;near me&quot; question now gets answered by Google, Maps, ChatGPT, Siri, Alexa+ and more. An interactive model of the chain from question to answer, and what breaks it.</description>
+    </item>
+    <item>
+      <title>State of the Slop: An honest look at AI services, Fall 2026</title>
+      <link>https://www.streamlinedcontent.com/reports/state-of-the-slop-2026/index.html</link>
+      <guid isPermaLink="true">https://www.streamlinedcontent.com/reports/state-of-the-slop-2026/index.html</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <description>An independent analysis of the AI services industry, Fall 2026: llms.txt readership, MCP security, the workslop tax, platform purges, FTC enforcement and what to buy instead. Every number sourced.</description>
+    </item>
+    <item>
+      <title>In pursuit of the hidden center: how local search really ranks service businesses</title>
+      <link>https://www.streamlinedcontent.com/insights/in-pursuit-of-the-hidden-center/index.html</link>
+      <guid isPermaLink="true">https://www.streamlinedcontent.com/insights/in-pursuit-of-the-hidden-center/index.html</guid>
+      <pubDate>Tue, 29 Sep 2026 12:00:00 +0000</pubDate>
+      <description>Every service-area business ranks from a point on the map it can&#x27;t see. What the hidden center is, why owners and customers see different results, and what you can actually move.</description>
+    </item>
+    <item>
+      <title>The Answer Engine Playbook for Small Business</title>
+      <link>https://www.streamlinedcontent.com/insights/answer-engine-playbook/index.html</link>
+      <guid isPermaLink="true">https://www.streamlinedcontent.com/insights/answer-engine-playbook/index.html</guid>
+      <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
+      <description>How a small business gets cited by ChatGPT, Perplexity, Gemini and Google AI Overviews: one canonical page per question, open crawler access, matching listings and human review.</description>
+    </item>
+  </channel>
+</rss>
