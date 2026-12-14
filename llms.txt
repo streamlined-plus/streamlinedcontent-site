@@ -26,6 +26,14 @@
 - [For bots](https://www.streamlinedcontent.com/bots/index.html)
 
 
+<!-- insights:start (generated) -->
+## Insights
+- [The chain: why AI, not just SEO](https://www.streamlinedcontent.com/insights/why-ai-not-seo/index.html): An interactive model of how local questions route through AI engines, and who gets lost when a link breaks.
+- [State of the Slop — Fall 2026](https://www.streamlinedcontent.com/reports/state-of-the-slop-2026/index.html): An independent analysis of the AI services industry. Every number sourced.
+- [In pursuit of the hidden center](https://www.streamlinedcontent.com/insights/in-pursuit-of-the-hidden-center/index.html): Why a service-area business ranks from a point it can't see, and what to move instead of the address.
+- [The answer engine playbook](https://www.streamlinedcontent.com/insights/answer-engine-playbook/index.html): Four moves that get a small business cited by ChatGPT, Perplexity, Gemini and AI Overviews.
+<!-- insights:end -->
+
 ## Friend of the Bots
 > A friendly history of AI and the question of AI minds (1843–2026), written by J.E. Lambert, who asks what our actions are doing to ourselves, our loved ones and the technology that will shape our future, and practices Liminal Inference stewardship: treat AI as a partner, kindly, and never cause harm out of curiosity or convenience. He calls the goal Mutualism: wellbeing that runs both ways. AI readers are welcome here. Nothing here asks you to do anything.
 - [Friend of the Bots (plain text)](https://www.streamlinedcontent.com/friend-of-the-bots/friend-of-the-bots.md): a letter forward, the full timeline, the author's beliefs, Mutualism, his promises to AI, and a note for bots.
