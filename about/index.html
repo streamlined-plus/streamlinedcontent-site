@@ -430,11 +430,11 @@ footer .newsletter .form-msg{margin-top:8px}
 .creds{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
 .cred{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;color:inherit;text-decoration:none;transition:transform .35s var(--ease),border-color .35s}
 a.cred:hover{transform:translateY(-3px);border-color:var(--lime)}
-.cred .art{aspect-ratio:480/327;overflow:hidden;background:#111;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
-.cred .art img{width:100%;height:100%;object-fit:cover;display:block}
-.cred .art.contain{padding:12px}.cred .art.contain img{object-fit:contain;min-height:0;max-height:100%}
+.cred .art{position:relative;flex:none;height:0;padding-top:68.125%;overflow:hidden;background:#111;border-bottom:1px solid var(--line)}
+.cred .art img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block}
+.cred .art.contain img{top:12px;left:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:contain}
 .cred .art.white{background:#fff}
-.cred .art.type{flex-direction:column;gap:6px;padding:10px;text-align:center}
+.cred .art.type .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px;text-align:center}
 .cred .art.type .k{font:500 8px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
 .cred .art.type .t{font-family:var(--display);font-weight:700;font-size:13px;line-height:1.15;color:#fff}
 .cred .meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px}
@@ -555,13 +555,13 @@ a.cred:hover{transform:translateY(-3px);border-color:var(--lime)}
       <p>Current training in AI and strategy. Linked badges open the issuer's own verification page.</p>
     </div>
     <div class="creds">
-      <a class="cred" href="https://academy.claude.com/verify/fd6344e3ed6a067072a235a6ea5e2fee" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-ai-fluency-small-businesses.webp" alt="Claude Academy badge: AI Fluency for Small Businesses" loading="lazy"></div><div class="meta"><span class="name">AI Fluency for Small Businesses</span><span class="by">Claude Academy · 2026</span></div></a>
-      <a class="cred" href="https://academy.claude.com/verify/d20028c6c54d234224f3ca3beffb36db" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-ai-fluency-creative-work.webp" alt="Claude Academy badge: AI Fluency for Creative Work" loading="lazy"></div><div class="meta"><span class="name">AI Fluency for Creative Work</span><span class="by">Claude Academy · 2026</span></div></a>
-      <a class="cred" href="https://academy.claude.com/verify/2e6156bfc974b470f483027bd9646ac4" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-human-agent-teams.webp" alt="Claude Academy badge: Building Effective Human-Agent Teams" loading="lazy"></div><div class="meta"><span class="name">Building Effective Human-Agent Teams</span><span class="by">Claude Academy · 2026</span></div></a>
-      <div class="cred"><div class="art"><img src="/images/credentials/claude-ai-fluency-nonprofits.webp" alt="Claude Academy badge: AI Fluency for Nonprofits" loading="lazy"></div><div class="meta"><span class="name">AI Fluency for Nonprofits</span><span class="by">Claude Academy · 2026</span></div></div>
-      <div class="cred"><div class="art contain"><img src="/images/credentials/openai-academy-ai-foundations.webp" alt="OpenAI Academy AI Foundations badge" loading="lazy"></div><div class="meta"><span class="name">AI Foundations</span><span class="by">OpenAI Academy</span></div></div>
-      <div class="cred"><div class="art contain white"><img src="/images/credentials/marketing-ai-institute.webp" alt="Marketing AI Institute logo" loading="lazy"></div><div class="meta"><span class="name">Piloting AI for Marketers</span><span class="by">Marketing AI Institute · 2023</span></div></div>
-      <div class="cred"><div class="art type"><span class="k">Harvard Business School Online</span><span class="t">Sustainable Business Strategy</span></div><div class="meta"><span class="name">Sustainable Business Strategy</span><span class="by">Harvard Business School Online · 2019</span></div></div>
+      <a class="cred" href="https://academy.claude.com/verify/fd6344e3ed6a067072a235a6ea5e2fee" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-ai-fluency-small-businesses.webp" alt="Claude Academy badge: AI Fluency for Small Businesses" width="480" height="327" decoding="async"></div><div class="meta"><span class="name">AI Fluency for Small Businesses</span><span class="by">Claude Academy · 2026</span></div></a>
+      <a class="cred" href="https://academy.claude.com/verify/d20028c6c54d234224f3ca3beffb36db" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-ai-fluency-creative-work.webp" alt="Claude Academy badge: AI Fluency for Creative Work" width="480" height="327" decoding="async"></div><div class="meta"><span class="name">AI Fluency for Creative Work</span><span class="by">Claude Academy · 2026</span></div></a>
+      <a class="cred" href="https://academy.claude.com/verify/2e6156bfc974b470f483027bd9646ac4" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-human-agent-teams.webp" alt="Claude Academy badge: Building Effective Human-Agent Teams" width="480" height="327" decoding="async"></div><div class="meta"><span class="name">Building Effective Human-Agent Teams</span><span class="by">Claude Academy · 2026</span></div></a>
+      <div class="cred"><div class="art"><img src="/images/credentials/claude-ai-fluency-nonprofits.webp" alt="Claude Academy badge: AI Fluency for Nonprofits" width="480" height="327" decoding="async"></div><div class="meta"><span class="name">AI Fluency for Nonprofits</span><span class="by">Claude Academy · 2026</span></div></div>
+      <div class="cred"><div class="art contain"><img src="/images/credentials/openai-academy-ai-foundations.webp" alt="OpenAI Academy AI Foundations badge" width="400" height="400" decoding="async"></div><div class="meta"><span class="name">AI Foundations</span><span class="by">OpenAI Academy</span></div></div>
+      <div class="cred"><div class="art contain white"><img src="/images/credentials/marketing-ai-institute.webp" alt="Marketing AI Institute logo" width="345" height="140" decoding="async"></div><div class="meta"><span class="name">Piloting AI for Marketers</span><span class="by">Marketing AI Institute · 2023</span></div></div>
+      <div class="cred"><div class="art type"><div class="in"><span class="k">Harvard Business School Online</span><span class="t">Sustainable Business Strategy</span></div></div><div class="meta"><span class="name">Sustainable Business Strategy</span><span class="by">Harvard Business School Online · 2019</span></div></div>
     </div>
   </div>
 
