@@ -424,6 +424,24 @@ footer .newsletter .form-msg{margin-top:8px}
   .nav.open a::after{display:none}
   .nav-toggle{display:grid}
 }
+/* About: bio + credentials */
+.bio-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px)}
+.bio-grid .copy p{color:var(--text);opacity:.88;font-size:17px;line-height:1.7;margin:0 0 18px;max-width:68ch;text-wrap:pretty}
+.creds{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+.cred{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;color:inherit;text-decoration:none;transition:transform .35s var(--ease),border-color .35s}
+a.cred:hover{transform:translateY(-3px);border-color:var(--lime)}
+.cred .art{aspect-ratio:480/327;background:#111;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.cred .art img{width:100%;height:100%;object-fit:cover;display:block}
+.cred .art.contain{padding:12px}.cred .art.contain img{object-fit:contain}
+.cred .art.white{background:#fff}
+.cred .art.type{flex-direction:column;gap:6px;padding:10px;text-align:center}
+.cred .art.type .k{font:500 8px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.cred .art.type .t{font-family:var(--display);font-weight:700;font-size:13px;line-height:1.15;color:#fff}
+.cred .meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px}
+.cred .name{font-weight:700;font-size:13px;line-height:1.25;color:#fff}
+.cred .by{font-family:var(--mono);font-size:10.5px;line-height:1.35;color:var(--muted)}
+@media (max-width:1000px){.bio-grid{grid-template-columns:1fr}.creds{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:560px){.creds{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -466,6 +484,18 @@ footer .newsletter .form-msg{margin-top:8px}
       <div><span>20+</span><div><strong>Years in content strategy</strong><p>Two decades turning complex ideas into clear, memorable messages.</p></div></div>
       <div><span>1/3</span><div><strong>Of the Fortune 100</strong><p>Work for roughly a third of the Fortune 100, usually side by side with the C-suite. No client names, ever.</p></div></div>
       <div><span>B2B</span><div><strong>Former Head of B2B Content Strategy</strong><p>Allstate Identity Protection: research, leader interviews and the messaging behind our most important client presentations.</p></div></div>
+    </div>
+  </div>
+
+  <div class="wrap section" id="bio">
+    <div class="bio-grid">
+      <div><span class="label"><i></i>Bio</span><h2 style="margin-top:18px">Meet J.E. <b>Lambert.</b></h2><p class="lede" style="margin-top:18px">Content strategist and product marketer. Builder of content systems that stay accurate as products change.</p></div>
+      <div class="copy">
+        <p>J.E. Lambert is a content strategist and product marketer with more than 20 years in emerging technology, including work for roughly a third of the Fortune 100, usually alongside the C-suite. The through line is building the content behind high-stakes executive conversations, preparing the leaders who deliver it, and designing content systems that stay accurate as products change.</p>
+        <p>As Head of B2B Content Strategy at Allstate Identity Protection (formerly InfoArmor), Lambert oversaw product marketing, messaging and positioning across a chain of audiences, from brokers to HR teams to CFOs to employees, who still had to choose to activate. Lambert led content for the company's most important executive and client presentations, served on the Partner Summit committee and the Broker Advisory Board for a channel that drove about 95% of revenue, and helped launch more than 1,100 partner microsites built from reusable content modules.</p>
+        <p>Earlier, Lambert led content and SEO at Music Times Network, where Lambert helped grow traffic from 2,000 to more than 4 million monthly visitors in 15 months. Lambert started out as a journalist and writer.</p>
+        <p>Since 2021, Lambert has run Streamlined Content, bringing Fortune 100-grade search, content and AI-answer strategy to small businesses and nonprofits. Lambert uses Claude daily, runs a home lab of local AI models, and published State of the Slop 2026, a 26-source audit of the AI services industry.</p>
+      </div>
     </div>
   </div>
 
@@ -516,6 +546,22 @@ footer .newsletter .form-msg{margin-top:8px}
       <div><b>5–10x</b><span>typical return on client investment at Streamlined Content</span></div>
       <div><b>~$60M</b><span>contract an industry ebook helped open the door to (their sales team closed it)</span></div>
       <div><b>2x</b><span>Net Promoter Score for an enterprise software partner</span></div>
+    </div>
+  </div>
+
+  <div class="wrap section" id="credentials">
+    <div class="section-head">
+      <div><span class="label"><i></i>Credentials</span><h2>Certified, <b>and checkable.</b></h2></div>
+      <p>Current training in AI and strategy. Linked badges open the issuer's own verification page.</p>
+    </div>
+    <div class="creds">
+      <a class="cred" href="https://academy.claude.com/verify/fd6344e3ed6a067072a235a6ea5e2fee" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-ai-fluency-small-businesses.webp" alt="Claude Academy badge: AI Fluency for Small Businesses" loading="lazy"></div><div class="meta"><span class="name">AI Fluency for Small Businesses</span><span class="by">Claude Academy · 2026</span></div></a>
+      <a class="cred" href="https://academy.claude.com/verify/d20028c6c54d234224f3ca3beffb36db" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-ai-fluency-creative-work.webp" alt="Claude Academy badge: AI Fluency for Creative Work" loading="lazy"></div><div class="meta"><span class="name">AI Fluency for Creative Work</span><span class="by">Claude Academy · 2026</span></div></a>
+      <a class="cred" href="https://academy.claude.com/verify/2e6156bfc974b470f483027bd9646ac4" target="_blank" rel="noopener" title="Verify on the issuer's site"><div class="art"><img src="/images/credentials/claude-human-agent-teams.webp" alt="Claude Academy badge: Building Effective Human-Agent Teams" loading="lazy"></div><div class="meta"><span class="name">Building Effective Human-Agent Teams</span><span class="by">Claude Academy · 2026</span></div></a>
+      <div class="cred"><div class="art"><img src="/images/credentials/claude-ai-fluency-nonprofits.webp" alt="Claude Academy badge: AI Fluency for Nonprofits" loading="lazy"></div><div class="meta"><span class="name">AI Fluency for Nonprofits</span><span class="by">Claude Academy · 2026</span></div></div>
+      <div class="cred"><div class="art contain"><img src="/images/credentials/openai-academy-ai-foundations.webp" alt="OpenAI Academy AI Foundations badge" loading="lazy"></div><div class="meta"><span class="name">AI Foundations</span><span class="by">OpenAI Academy</span></div></div>
+      <div class="cred"><div class="art contain white"><img src="/images/credentials/marketing-ai-institute.webp" alt="Marketing AI Institute logo" loading="lazy"></div><div class="meta"><span class="name">Piloting AI for Marketers</span><span class="by">Marketing AI Institute · 2023</span></div></div>
+      <div class="cred"><div class="art type"><span class="k">Harvard Business School Online</span><span class="t">Sustainable Business Strategy</span></div><div class="meta"><span class="name">Sustainable Business Strategy</span><span class="by">Harvard Business School Online · 2019</span></div></div>
     </div>
   </div>
 
