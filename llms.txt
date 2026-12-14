@@ -20,6 +20,7 @@
 
 ## Start here
 - [About J.E. Lambert](https://www.streamlinedcontent.com/about/index.html)
+- [Case studies](https://www.streamlinedcontent.com/case-studies/index.html): SEO, campaign and event results with real numbers and no client names
 - [Contact us](https://www.streamlinedcontent.com/contact/index.html)
 - [Answer engine playbook](https://www.streamlinedcontent.com/insights/answer-engine-playbook/index.html)
 - [The chain: why AI, not just SEO (interactive model of local AI answers)](https://www.streamlinedcontent.com/insights/why-ai-not-seo/index.html)
