@@ -430,9 +430,9 @@ footer .newsletter .form-msg{margin-top:8px}
 .creds{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
 .cred{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;color:inherit;text-decoration:none;transition:transform .35s var(--ease),border-color .35s}
 a.cred:hover{transform:translateY(-3px);border-color:var(--lime)}
-.cred .art{aspect-ratio:480/327;background:#111;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.cred .art{aspect-ratio:480/327;overflow:hidden;background:#111;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
 .cred .art img{width:100%;height:100%;object-fit:cover;display:block}
-.cred .art.contain{padding:12px}.cred .art.contain img{object-fit:contain}
+.cred .art.contain{padding:12px}.cred .art.contain img{object-fit:contain;min-height:0;max-height:100%}
 .cred .art.white{background:#fff}
 .cred .art.type{flex-direction:column;gap:6px;padding:10px;text-align:center}
 .cred .art.type .k{font:500 8px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
