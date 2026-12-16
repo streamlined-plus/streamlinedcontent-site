@@ -29,6 +29,7 @@
 
 <!-- insights:start (generated) -->
 ## Insights
+- [Chicago SaaS Market Intelligence Sample](https://www.streamlinedcontent.com/reports/chicago-saas-market-intelligence/index.html): A working sample of our market research on Chicago's SaaS sector, built from live public data.
 - [The chain: why AI, not just SEO](https://www.streamlinedcontent.com/insights/why-ai-not-seo/index.html): An interactive model of how local questions route through AI engines, and who gets lost when a link breaks.
 - [State of the Slop — Fall 2026](https://www.streamlinedcontent.com/reports/state-of-the-slop-2026/index.html): An independent analysis of the AI services industry. Every number sourced.
 - [In pursuit of the hidden center](https://www.streamlinedcontent.com/insights/in-pursuit-of-the-hidden-center/index.html): Why a service-area business ranks from a point it can't see, and what to move instead of the address.

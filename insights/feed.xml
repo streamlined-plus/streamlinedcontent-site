@@ -6,7 +6,14 @@
     <atom:link href="https://www.streamlinedcontent.com/insights/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Long reads on search, AI answers, and the quiet mechanics of being chosen.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Chicago SaaS Market Intelligence Sample</title>
+      <link>https://www.streamlinedcontent.com/reports/chicago-saas-market-intelligence/index.html</link>
+      <guid isPermaLink="true">https://www.streamlinedcontent.com/reports/chicago-saas-market-intelligence/index.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A sample market intelligence deliverable on Chicago&#x27;s SaaS sector: live search data, twelve-month trend signals, a knowledge graph you can question, and a buyer persona built from survey evidence.</description>
+    </item>
     <item>
       <title>The Chain: Why AI, Not Just SEO, Decides Who Gets Named</title>
       <link>https://www.streamlinedcontent.com/insights/why-ai-not-seo/index.html</link>
