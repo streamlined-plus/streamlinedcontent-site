@@ -405,6 +405,40 @@ footer .newsletter .form-msg{margin-top:8px}
   .nav.open a::after{display:none}
   .nav-toggle{display:grid}
 }
+
+/* offers ladder */
+.stage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,48px)}
+.stage{padding:30px 30px 24px;display:flex;flex-direction:column;gap:14px}
+.stage .top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stage .top .num{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.stage .price{margin-left:auto;font-family:var(--display);font-size:22px;color:#fff;letter-spacing:-.01em}
+.stage .price small{font-family:var(--body);font-size:13px;color:var(--muted);font-weight:500;margin-right:6px}
+.stage h3 b{color:var(--lime)}
+.stage p{color:var(--muted);font-size:15.5px}
+.stage ul{list-style:none;display:grid;gap:8px;margin-top:2px}
+.stage li{position:relative;padding-left:18px;color:var(--muted);font-size:15px}
+.stage li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.stage .go{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+.stage .go a{color:var(--text);font-weight:600}
+.stage .go a:hover{color:var(--lime)}
+.giveback{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,5vw,72px);align-items:start}
+.giveback .card{padding:clamp(24px,3vw,38px)}
+.fine{list-style:none;display:grid;gap:18px;margin-top:6px}
+.fine li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.fine li:last-child{border-bottom:0;padding-bottom:0}
+.fine strong{color:#fff;font-weight:600}
+.fine span{color:var(--muted);font-size:15px}
+.plan{margin-top:28px;padding:22px 24px;border-radius:var(--r);background:var(--surface-2);border:1px solid var(--line)}
+.plan .amt{font-family:var(--display);font-size:34px;color:#fff;letter-spacing:-.02em;line-height:1.1}
+.plan .amt small{font-family:var(--body);font-size:14px;color:var(--muted);font-weight:500}
+.plan ul{list-style:none;display:grid;gap:8px;margin-top:14px}
+.plan li{position:relative;padding-left:18px;color:var(--muted);font-size:15px}
+.plan li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.also{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:28px;color:var(--muted);font-size:15px}
+.also a{border:1px solid var(--line-strong);border-radius:999px;padding:8px 16px;color:var(--text)}
+.also a:hover{border-color:var(--lime)}
+@media (max-width:1000px){.giveback{grid-template-columns:1fr}}
+@media (max-width:760px){.stage-grid{grid-template-columns:1fr}.stage .price{margin-left:0;width:100%}}
 </style>
 </head>
 <body>
@@ -463,6 +497,7 @@ footer .newsletter .form-msg{margin-top:8px}
         <span class="label">On this page</span>
         <a href="#what-changes" data-anchor>What changes</a>
         <a href="#what-you-get" data-anchor>What you get</a>
+        <a href="#wix" data-anchor>Websites on Wix</a>
         <a href="#how-we-work" data-anchor>How we work</a>
         <a href="#related" data-anchor>Related solutions</a>
       </aside>
@@ -483,6 +518,34 @@ footer .newsletter .form-msg{margin-top:8px}
     <div class="section-head"><div><h2 id="what-you-get">What you get</h2></div><p>Practical deliverables that turn visits into conversations.</p></div>
     <div class="cols3"><div><strong>Messaging + page map</strong><p>Which pages you need, what each one is for, and the words that carry it.</p></div><div><strong>Conversion-ready templates</strong><p>Home, service, location and landing templates with the next step built in.</p></div><div><strong>Technical foundation</strong><p>Speed, accessibility, schema and analytics wired from day one.</p></div></div>
   </div></div>
+  <div class="wrap section">
+    <div class="giveback">
+      <div>
+        <span class="label"><i></i>Websites on Wix</span>
+        <h2 id="wix" style="margin-top:18px">Your site on Wix. <b>Half our commission goes back to you.</b></h2>
+        <p class="lede">We build on Wix as a Wix partner. When Wix pays us a share of what your site spends with Wix, we give you half. Choose one of our standard templates and your site comes with our monthly Growth plan.</p>
+        <div class="plan">
+          <div class="amt"><small>Growth plan, starting at</small><br>$299<small> / month</small></div>
+          <ul>
+            <li>Your Wix site on one of our standard templates</li>
+            <li>Everything in the Content package: monthly content, listings upkeep and AEO</li>
+            <li>A plain-language monthly report</li>
+          </ul>
+        </div>
+        <p style="margin-top:16px;color:var(--faint);font-size:14.5px">Custom designs, extra pages and automation are quoted separately. Your Wix plan is billed by Wix.</p>
+      </div>
+      <div class="card">
+        <span class="label"><i></i>How the give-back works</span>
+        <ul class="fine" style="margin-top:20px">
+          <li><strong>Half of every share Wix pays us</strong><span>Wix pays partners a share of certain purchases on the sites they build, mainly yearly or longer Wix plans and some sales through Wix Payments. We pass half of what we receive for your site back to you.</span></li>
+          <li><strong>It can take months</strong><span>Wix pays partners on its own schedule, after a minimum balance and 30 to 60 days after the month closes. We pass your half on once Wix pays us, so the first give-back can take several months to arrive.</span></li>
+          <li><strong>Only qualifying purchases count</strong><span>Your site has to be created in our Wix partner workspace. Monthly plans, coupon or discount purchases, and plans you already own don't earn a share.</span></li>
+          <li><strong>Wix sets the rules</strong><span>Wix can change or end its partner program at any time, with or without notice. If it does, what we can give back changes with it.</span></li>
+          <li><strong>The site is still yours</strong><span>We can move the site to your own Wix account, and Wix keeps paying the share after the move.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
   <div class="wrap section">
     <h2 id="how-we-work" style="margin-bottom:40px">A <em class="sf">clear</em> path forward.</h2>
     <div class="cols3"><div><span class="n">01</span><strong>Map the visitor’s path</strong><p>We audit where people land, what they ask, and where they leave.</p></div><div><span class="n">02</span><strong>Rebuild the pages that matter</strong><p>Messaging first, then design, then a build that stays fast.</p></div><div><span class="n">03</span><strong>Launch + refine</strong><p>We ship, measure the actions that count, and tune the pages that carry them.</p></div></div>
