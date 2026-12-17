@@ -473,6 +473,20 @@ footer .newsletter .form-msg{margin-top:8px}
   .nav.open a::after{display:none}
   .nav-toggle{display:grid}
 }
+
+/* report callout */
+.rcall{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(26px,3.6vw,48px);border-radius:var(--r);border:1px solid rgba(193,255,114,.45);background:radial-gradient(120% 140% at 0% 0%,rgba(193,255,114,.10),transparent 55%),var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.rcall h2{margin-top:16px}
+.rcall p.lede{margin-top:16px;max-width:52ch}
+.rcall .actions{margin-top:26px}
+.rstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rstat{padding:20px 20px 18px;border-radius:16px;background:var(--ink-2);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.rstat b{font-family:var(--display);font-size:clamp(30px,3.4vw,44px);line-height:1;color:#fff;letter-spacing:-.02em}
+.rstat b i{font-style:normal;color:var(--lime)}
+.rstat span{color:var(--muted);font-size:14px;line-height:1.45}
+.rstat small{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--faint);text-transform:uppercase}
+@media (max-width:900px){.rcall{grid-template-columns:1fr}}
+@media (max-width:480px){.rstats{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -540,6 +554,24 @@ footer .newsletter .form-msg{margin-top:8px}
     </div>
   </div>
 
+
+  <div class="wrap section" id="chicago-saas-report" style="padding-top:clamp(8px,2vw,24px)">
+    <div class="rcall">
+      <div>
+        <span class="pill lime">New research</span>
+        <h2>We mapped Chicago's SaaS market. <b>Five leaders lost half their search footprint.</b></h2>
+        <p class="lede">Live search data, twelve months of rankings for five sector leaders, a 51-entity knowledge graph and a survey-built buyer persona. It's the research we run before we write a word for a software company, and every figure is sourced.</p>
+        <div class="actions"><a class="btn btn-lime" href="/reports/chicago-saas-market-intelligence/index.html">Read the Chicago SaaS report <span class="arrow">↗</span></a><a class="btn btn-ghost" href="/contact/index.html">Get this for your market</a></div>
+      </div>
+      <div class="rstats" aria-label="Headline findings from the Chicago SaaS report">
+          <div class="rstat"><b><i>−</i>79<i>%</i></b><span>ranking keywords lost by Sprout Social in a year, the steepest drop of five Chicago leaders</span><small>Dec 2025 to Nov 2026</small></div>
+          <div class="rstat"><b>51<i>%</i></b><span>of B2B software buyers now start research in an AI chatbot, up from 29%</span><small>G2 · 2026 survey</small></div>
+          <div class="rstat"><b>404</b><span>SaaS companies based in Chicago, with $10.2B in combined revenue</span><small>GetLatka · June 2026</small></div>
+          <div class="rstat"><b>12<i>/</i>17</b><span>Google suggestions for "chicago saas" are tax questions, not vendor searches</span><small>Google autocomplete</small></div>
+        </div>
+    </div>
+  </div>
+
   <div class="band"><div class="wrap section">
     <div class="section-head">
       <div><span class="label"><i></i>The change, in numbers</span><h2>How buyers choose software now. <b>The chatbot writes the shortlist.</b></h2></div>
@@ -554,10 +586,6 @@ footer .newsletter .form-msg{margin-top:8px}
       <div class="path-cap"><span class="label"><i></i>How a software buyer chooses now</span><span>Every stop on the path is a place you're either cited — or skipped.</span></div>
     </div>
     <div class="stat-grid" style="margin-top:44px"><div class="stat lead"><b>51<i>%</i></b><p>of B2B software buyers now begin their purchase process in an AI chatbot rather than a search engine.</p><small>G2 · The Answer Economy · 2026 · n=1,076</small></div><div class="stat"><b>69<i>%</i></b><p>chose a different vendor than they initially planned, based on AI chatbot guidance.</p><small>G2 · The Answer Economy · 2026 · n=1,076</small></div><div class="stat"><b>85<i>%</i></b><p>think more highly of a vendor when an AI chatbot recommends it.</p><small>G2 · The Answer Economy · 2026 · n=1,076</small></div><div class="stat"><b>71<i>%</i></b><p>rely on AI chatbots for software research, up from 60% a year earlier.</p><small>G2 · The Answer Economy · 2026 · n=1,076</small></div></div>
-    <div class="card" style="margin-top:28px;padding:22px 26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
-      <div style="flex:1 1 420px"><span class="label"><i></i>Sample deliverable</span><p style="margin:8px 0 0">See this research run on a real market. In our Chicago SaaS sample, five software companies each lost over half their ranking keywords in a year.</p></div>
-      <a class="btn btn-ghost" href="/reports/chicago-saas-market-intelligence/index.html">Read the Chicago SaaS sample <span class="arrow">↗</span></a>
-    </div>
   </div></div>
 
   <div class="wrap section">
