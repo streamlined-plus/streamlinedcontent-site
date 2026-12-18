@@ -62,7 +62,7 @@ table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 6px}th{te
 .bars{display:grid;gap:10px}.bar{display:grid;grid-template-columns:200px 1fr 90px;gap:12px;align-items:center;font-size:14px}
 .bar .bt{height:14px;background:#0f0f0f;border-radius:7px;overflow:hidden}.bar .bt i{display:block;height:100%;min-width:2px;border-radius:7px}
 .bar .bv{font:500 13px "JetBrains Mono",monospace;color:var(--lime);text-align:right}
-.ladder{display:grid;gap:8px}.rung{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 16px;background:#0f0f0f;border-radius:12px;border-left:6px solid var(--lime);margin-left:calc(var(--i) * 28px)}
+.ladder{display:grid;gap:8px}.rung{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px 16px;background:#0f0f0f;border-radius:12px;border-left:6px solid var(--lime);margin-left:calc(var(--i) * 28px)}
 .rung .rl{font-weight:600}.rung .rp{font:500 13px "JetBrains Mono",monospace;color:var(--lime)}
 .tl{display:grid;gap:0}.tli{display:grid;grid-template-columns:90px 1fr 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;position:relative;padding-left:26px}
 .tli::before{content:"";position:absolute;left:4px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--lime)}.tli::after{content:"";position:absolute;left:8px;top:28px;bottom:-14px;width:1px;background:var(--line)}
@@ -83,9 +83,10 @@ dt{font-family:"Bricolage Grotesque",sans-serif;font-size:19px;color:var(--lime)
 .yaml .k{color:var(--m)}.yaml .v{color:var(--lime)}.yaml .tag{position:absolute;top:10px;right:14px;font-size:10px;letter-spacing:.14em;color:var(--m)}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 60px;font:500 11.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--m);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .tools{position:fixed;left:18px;bottom:18px;display:flex;gap:8px;z-index:5}.tools button{background:var(--lime);color:var(--ink);border:0;font:600 12px "JetBrains Mono",monospace;letter-spacing:.1em;padding:10px 14px;border-radius:999px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.45)}
-@media(max-width:960px){.lay{grid-template-columns:1fr}.toc{position:static;flex-direction:row;flex-wrap:wrap}.stats,.stats.four,.lia,.rules,.gloss{grid-template-columns:1fr 1fr}.bar{grid-template-columns:120px 1fr 70px}.tli{grid-template-columns:80px 1fr}.tli .to{grid-column:2}}
-@media(max-width:600px){.stats,.stats.four,.lia,.rules,.gloss{grid-template-columns:1fr}.cover .foot{grid-template-columns:1fr}.cover .foot span{text-align:left!important}}
-@media print{body{background:#fff;color:#111}.cover{min-height:auto;page-break-after:always}.toc,.tools{display:none}.lay{grid-template-columns:1fr}.sec{page-break-inside:avoid;border-top:1px solid #ccc}.stat,.fig,.lia>div,.rules>div,.gloss>div,.monday,.yaml{background:#f4f4f0;color:#111;box-shadow:none;border-color:#ddd}.stat b,.num,sup a,.bar .bv,dt,.closing p,.rung .rp{color:#3a7d00}.monday{background:#e8ffc2}h2 b{color:#3a7d00}.yaml .v{color:#3a7d00}.pq{color:#111}h3{color:#111}}
+@media(max-width:960px){.lay{grid-template-columns:minmax(0,1fr)}.toc{position:static;flex-direction:row;flex-wrap:wrap}.stats,.stats.four,.lia,.rules,.gloss{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{grid-template-columns:120px 1fr 70px}.tli{grid-template-columns:80px 1fr}.tli .to{grid-column:2}}
+@media(max-width:600px){.stats,.stats.four,.lia,.rules,.gloss{grid-template-columns:minmax(0,1fr)}.cover .foot{grid-template-columns:minmax(0,1fr)}.cover .foot span{text-align:left!important}}
+@media print{body{background:#fff;color:#111}.cover{min-height:auto;page-break-after:always}.toc,.tools{display:none}.lay{grid-template-columns:minmax(0,1fr)}.sec{page-break-inside:avoid;border-top:1px solid #ccc}.stat,.fig,.lia>div,.rules>div,.gloss>div,.monday,.yaml{background:#f4f4f0;color:#111;box-shadow:none;border-color:#ddd}.stat b,.num,sup a,.bar .bv,dt,.closing p,.rung .rp{color:#3a7d00}.monday{background:#e8ffc2}h2 b{color:#3a7d00}.yaml .v{color:#3a7d00}.pq{color:#111}h3{color:#111}}
+@media(max-width:420px){.rung{margin-left:calc(var(--i) * 14px);padding:10px 12px}}
 </style>
 </head>
 <body>

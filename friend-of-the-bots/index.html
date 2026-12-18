@@ -162,7 +162,8 @@ footer .love { font-family: var(--display); font-weight: 700; font-size: 1.2rem;
 
 @media (max-width: 720px) {
   .hero, .era, .bots, .promise { grid-template-columns: 1fr; }
-  .era .side { position: static; grid-template-columns: 120px 1fr; align-items: center; }
+  .era .side { position: static; grid-template-columns: minmax(0,120px) minmax(0,1fr); align-items: center; }
+  .era .side h2 { overflow-wrap: break-word; }
   .hero img { max-width: min(360px, 100%); }
   .bots img { max-width: 220px; }
 }
